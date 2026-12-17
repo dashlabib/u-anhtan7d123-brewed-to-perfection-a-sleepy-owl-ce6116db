@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+"""Copy the sleepy-owl entry.png to /output/entry.png and verify it."""
+
 import os, shutil, struct, sys
 
 def dimensions(data):
